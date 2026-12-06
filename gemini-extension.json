@@ -1,0 +1,23 @@
+{
+  "name": "arbling-blog",
+  "version": "1.0.0",
+  "description": "Run your Arbling blog setup, get topics from Google Search Console, order articles from your plan allowance, approve revisions and create WordPress drafts.",
+  "mcpServers": {
+    "arbling-blog": {
+      "type": "http",
+      "url": "https://api.arbling.com/api/mcp/blog",
+      "headers": {
+        "Authorization": "Bearer ${ARBLING_BLOG_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Arbling blog key",
+      "description": "A blog key (blog:read or blog:write) from your Arbling cabinet: Settings -> Tracking code -> Read access for your own AI agents -> Blog setup and articles.",
+      "envVar": "ARBLING_BLOG_KEY",
+      "sensitive": true
+    }
+  ],
+  "contextFileName": "GEMINI.md"
+}
